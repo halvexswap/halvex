@@ -24,7 +24,7 @@ body,.toc button{font-family:"Familjen Grotesk","Segoe UI",sans-serif}body{font-
 h1,h2,h3{font-family:"Familjen Grotesk","Segoe UI",sans-serif;font-stretch:100%;font-weight:700;letter-spacing:-.03em}h3{letter-spacing:-.01em}
 nav .btn{border-radius:5px}pre{border-radius:0}.toc button{border-left:0;border-top:1px solid #533043;padding:9px 10px}.toc [aria-current],.toc [aria-current]:hover{background:#ff7d42;color:#210b05}
 .xl{display:inline-flex!important;align-items:center;gap:9px}footer nav{flex-wrap:wrap}
-.xi{display:inline-flex;align-items:center}
+.xi{display:inline-flex;align-items:center}@media(max-width:520px){header .gh{display:none}}
 /* docs */
 .skip{position:absolute;left:-999px;top:8px;z-index:9;background:#ff7d42;color:#210b05;padding:10px 16px}.skip:focus{left:8px}
 .docs .doc{grid-template-columns:230px minmax(0,820px)}
