@@ -5,6 +5,7 @@
   <img src="https://img.shields.io/badge/dependencies-0-ff7d42" alt="No dependencies">
   <img src="https://img.shields.io/badge/networks-7-f0568a" alt="Seven networks">
   <img src="https://img.shields.io/badge/status-early-8357e8" alt="Status: early">
+  <a href="https://x.com/HalvexHQ"><img src="https://img.shields.io/badge/follow-%40HalvexHQ-150a12?logo=x" alt="Follow @HalvexHQ on X"></a>
 </p>
 
 <p align="center">
@@ -12,7 +13,8 @@
   <a href="docs/client.md">Client reference</a> ·
   <a href="docs/agents.md">Agent guide</a> ·
   <a href="SECURITY.md">Security</a> ·
-  <a href="#roadmap">Roadmap</a>
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="https://x.com/HalvexHQ">X</a>
 </p>
 
 # Halvex
@@ -320,3 +322,5 @@ No. Halvex supports Robinhood Chain as a network. It is not affiliated with or e
 ## Contributing
 
 Bug reports are the most useful thing you can send, above all ones about a number that looked wrong. [CONTRIBUTING.md](CONTRIBUTING.md) explains what helps. For anything that could cost someone money, read [SECURITY.md](SECURITY.md) first.
+
+News about the project goes out on X at [@HalvexHQ](https://x.com/HalvexHQ).
