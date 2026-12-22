@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.halvex.finance"><b>halvex.finance</b></a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="docs/client.md">Client reference</a> ·
   <a href="docs/agents.md">Agent guide</a> ·
@@ -27,7 +28,7 @@ Halvex closes that gap. It asks several bridges for a live price, puts the one t
 
 It comes in two parts:
 
-- **A website** where anyone can compare routes and swap with their own wallet.
+- **[A website](https://www.halvex.finance)** where anyone can compare routes and swap with their own wallet.
 - **`halvex.js`**, the client behind it. One file, no dependencies, no build step, no API key.
 
 > [!WARNING]
