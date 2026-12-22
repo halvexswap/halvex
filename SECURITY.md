@@ -32,4 +32,4 @@ There is no paid bounty programme.
 
 ## Scams
 
-Nobody from Halvex will ask for your recovery phrase or offer to "sync" your wallet. $HALVEX has not launched, so any token sold under that name today is not ours.
+Nobody from Halvex will ask for your recovery phrase or offer to "sync" your wallet. The only $HALVEX contract is `0x69cb478d8dbf0e20ef0444a1ce9fad82d33de6dd` on Robinhood Chain. A token at any other address is not ours.

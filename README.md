@@ -264,9 +264,9 @@ They need Node 22 or newer and nothing else. A fake wallet and a fake route serv
 - [x] Swaps from six EVM networks
 - [x] Cost limits and a minimum received
 - [x] Tracking that survives a closed tab
+- [x] $HALVEX on Robinhood Chain
 
 **Next**
-- [ ] $HALVEX on Robinhood Chain
 - [ ] Swaps that start on Solana
 - [ ] More assets on each network
 - [ ] History of past swaps
@@ -280,7 +280,15 @@ No dates, because we would only be guessing.
 
 ## $HALVEX
 
-$HALVEX is planned for Robinhood Chain. **It has not launched and has no contract address.** If someone is selling it today, it is not ours. When there is an address, it will be published in this repository and on the website.
+$HALVEX launched on Robinhood Chain on 22 December 2026. This is its only contract address:
+
+```text
+0x69cb478d8dbf0e20ef0444a1ce9fad82d33de6dd
+```
+
+[Explorer](https://robinhoodchain.blockscout.com/token/0x69cb478d8dbf0e20ef0444a1ce9fad82d33de6dd) · [Pons](https://ponsfamily.com/launchpad/0x69cb478d8dbf0e20ef0444a1ce9fad82d33de6dd)
+
+A token at any other address is not ours, whatever its name. Pons lists a 2% creator fee. The price can fall to zero, and you do not need the token to use Halvex.
 
 ## Questions
 
