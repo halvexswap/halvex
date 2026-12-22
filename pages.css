@@ -1,0 +1,46 @@
+*{box-sizing:border-box;margin:0}
+html{background:#150a12;scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 17px/1.65 "Segoe UI",sans-serif;color:#fbeef2;background:radial-gradient(900px 520px at 88% -80px,#5a2030,#150a1200)}
+a{color:inherit;text-decoration-color:#ff7d42;text-underline-offset:4px}:focus-visible{outline:2px solid #d3bdff;outline-offset:4px}
+h1,h2,h3,.brand{font-family:"Familjen Grotesk","Segoe UI",sans-serif;font-stretch:122%;line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(36px,6vw,72px);font-weight:650}h2{font-size:clamp(25px,3vw,36px);font-weight:650}h3{font-size:19px;font-weight:650;letter-spacing:0;margin-top:30px}
+header{position:sticky;top:0;z-index:5;background:#150a12;border-bottom:1px solid #533043;display:flex;justify-content:space-between;align-items:center;padding:12px clamp(20px,5vw,80px)}
+.brand{display:flex;gap:10px;align-items:center;font-size:19px;font-weight:700;text-decoration:none}.brand svg{width:28px}
+nav{display:flex;align-items:center;gap:22px}nav a{text-decoration:none;color:#d0b3c0;font-weight:600;font-size:15px;padding:8px 0}nav a:hover{color:#fbeef2}
+nav .btn{border:1px solid #ff7d42;background:#ff7d42;color:#210b05;border-radius:99px;padding:8px 18px;white-space:nowrap}nav .btn:hover{background:#ff9665;color:#210b05}
+.top{padding:clamp(56px,9vw,120px) clamp(20px,5vw,80px) clamp(36px,5vw,64px);max-width:1400px;margin:auto}.top p{margin-top:18px;font-size:20px;color:#d0b3c0;max-width:58ch}
+.doc{display:grid;grid-template-columns:200px minmax(0,780px);gap:clamp(40px,7vw,110px);max-width:1400px;margin:auto;padding:0 clamp(20px,5vw,80px) 110px}
+.toc{position:sticky;top:96px;align-self:start;display:grid;gap:2px}.toc button{background:none;border:0;border-left:2px solid #533043;padding:7px 0 7px 16px;font:600 16px/1.4 inherit;font-family:inherit;color:#d0b3c0;text-align:left;cursor:pointer}.toc button:hover{color:#fbeef2}.toc [aria-current]{color:#fbeef2;border-color:#ff7d42}
+main section{padding-bottom:64px}main section>p,main li{color:#d9c0cb;max-width:66ch}main section>p{margin-top:14px}main ul,main ol{margin-top:14px;padding-left:22px}main li{padding:4px 0}
+pre{margin-top:18px;background:#21111c;border:1px solid #533043;border-radius:16px;padding:22px;overflow-x:auto;font:500 15px/1.8 Consolas,Menlo,monospace}
+code{font:500 .92em Consolas,Menlo,monospace;color:#ffb08c;overflow-wrap:anywhere}pre code{color:#fbeef2;font-size:1em;overflow-wrap:normal}
+.tw{overflow-x:auto;margin-top:18px}table{width:100%;border-collapse:collapse;text-align:left}th,td{padding:12px 18px 12px 0;border-top:1px solid #533043;vertical-align:top}thead th{border:0;color:#d0b3c0;font-size:15px}td{color:#d9c0cb}
+footer{border-top:1px solid #533043;padding:30px clamp(20px,5vw,80px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;color:#d0b3c0;font-size:15px}
+@media(max-width:800px){.doc{grid-template-columns:minmax(0,1fr);gap:36px}.toc{position:static;grid-template-columns:1fr 1fr;column-gap:18px}header nav{gap:14px}header nav a:nth-child(2){display:none}.brand{font-size:17px}pre{font-size:14px;padding:16px}main section{padding-bottom:52px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+td code{overflow-wrap:normal;white-space:nowrap}
+.brand{font-family:Sora,"Segoe UI",sans-serif;font-stretch:100%;font-weight:600;letter-spacing:-.05em;font-size:22px}.brand img{display:block;width:31px;height:31px}
+body,.toc button{font-family:"Familjen Grotesk","Segoe UI",sans-serif}body{font-size:18px}
+h1,h2,h3{font-family:"Familjen Grotesk","Segoe UI",sans-serif;font-stretch:100%;font-weight:700;letter-spacing:-.03em}h3{letter-spacing:-.01em}
+nav .btn{border-radius:5px}pre{border-radius:0}.toc button{border-left:0;border-top:1px solid #533043;padding:9px 10px}.toc [aria-current],.toc [aria-current]:hover{background:#ff7d42;color:#210b05}
+.xl{display:inline-flex!important;align-items:center;gap:9px}footer nav{flex-wrap:wrap}
+.xi{display:inline-flex;align-items:center}
+/* docs */
+.skip{position:absolute;left:-999px;top:8px;z-index:9;background:#ff7d42;color:#210b05;padding:10px 16px}.skip:focus{left:8px}
+.docs .doc{grid-template-columns:230px minmax(0,820px)}
+.docs .top{padding-bottom:clamp(40px,5vw,72px)}
+.ways{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;border-top:2px solid #fbeef2;border-bottom:1px solid #533043}.ways a{text-decoration:none;padding:18px 20px 22px 0}.ways a+a{border-left:1px solid #533043;padding-left:20px}.ways b{display:block;font-size:20px}.ways span{color:#d0b3c0;font-size:16px}.ways a:hover b{color:#ff7d42}
+.docs .toc{display:block;max-height:calc(100vh - 116px);overflow-y:auto;scrollbar-width:thin;scrollbar-color:#533043 transparent;padding-bottom:20px}
+.tocbox summary{display:none}.toc div+div{margin-top:22px}.toc b{display:block;font-size:15px;color:#fbeef2;padding:0 10px 6px}.toc a{display:block;text-decoration:none;color:#d0b3c0;font-size:16px;line-height:1.35;padding:6px 10px}.toc a:hover{color:#fbeef2}
+.grp+.grp{border-top:2px solid #fbeef2;padding-top:40px;margin-top:16px}.gn{color:#ff7d42;font-weight:600;font-size:17px;margin-bottom:22px}
+.docs main section{outline:none;padding-bottom:72px}.docs h3{font-size:21px;margin-top:36px}.docs h3+p,.docs h3+ul,.docs h3+ol{margin-top:8px}.docs main section>p{max-width:68ch}.docs main li{padding:5px 0}.docs main b{color:#fbeef2}
+.docs td{font-size:17px;line-height:1.5}.docs td:first-child{color:#fbeef2}.docs tbody tr:last-child td{border-bottom:1px solid #533043}.addr td{white-space:nowrap}
+.cb{margin-top:22px;border:1px solid #533043;background:#21111c}.cbh{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #533043;padding:4px 8px 4px 20px;font-size:15px;color:#d0b3c0}.cbh button{border:0;background:none;color:#fbeef2;font:600 15px "Familjen Grotesk","Segoe UI",sans-serif;padding:10px 12px;cursor:pointer}.cbh button:hover{color:#ff7d42}.cbh .run{color:#ff7d42}.cbh button:disabled{opacity:.6}
+.cb pre{margin:0;border:0;background:none;padding:18px 20px}.cb code em{font-style:normal;color:#d3bdff}.cb code s{text-decoration:none;color:#ffb08c}.cb code i{font-style:normal;color:#b796a6}
+.cb output{display:block;border-top:1px solid #533043;padding:16px 20px;max-height:340px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;font:500 15px/1.7 Consolas,Menlo,monospace;color:#fbeef2;background:#150a12}.cb output[hidden]{display:none}
+.nb{margin-top:24px;border-top:2px solid #ff7d42;border-bottom:1px solid #533043;padding:14px 0 16px;max-width:68ch}
+.gl{margin-top:20px}.gl dt{font-weight:700;border-top:1px solid #533043;padding-top:14px}.gl dd{margin:2px 0 14px;color:#d9c0cb;max-width:66ch}
+@media(max-width:900px){.docs .doc{grid-template-columns:minmax(0,1fr);gap:32px}.docs .toc{position:sticky;top:var(--hd,64px);z-index:4;max-height:none;overflow:visible;padding:0;margin:0 calc(-1*clamp(20px,5vw,80px));background:#21111c;border-block:1px solid #533043}
+ .tocbox summary{display:block;cursor:pointer;font-weight:600;padding:13px clamp(20px,5vw,80px)}.tocbox summary::after{content:"+";float:right;color:#ff7d42;font-size:22px;line-height:1}.tocbox[open] summary::after{content:"\2212"}.tocbox[open]{max-height:72vh;overflow-y:auto}.toc div{padding:8px calc(clamp(20px,5vw,80px) - 10px)}.toc div+div{margin-top:6px}.toc a{padding:10px}
+ .docs{--sp:140px}html:has(.docs){scroll-padding-top:136px}.ways{grid-template-columns:1fr 1fr}.ways a:nth-child(3){border-left:0;padding-left:0}.ways a:nth-child(n+3){border-top:1px solid #533043}.ways a:nth-child(3){padding-left:0}.docs td{font-size:16px}.docs main section{padding-bottom:56px}}
+@media(max-width:480px){.ways{grid-template-columns:1fr;margin-top:32px}.ways a,.ways a+a{border-left:0;padding:14px 0}.ways a+a{border-top:1px solid #533043}.cbh{padding-left:16px}.cb pre{padding:16px}.cb output{padding:14px 16px;font-size:14px}}
